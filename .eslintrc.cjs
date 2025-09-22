@@ -23,16 +23,37 @@ module.exports = {
     ],
     plugins: ["@typescript-eslint", "prettier"],
     rules: {
-        // Example overrides
+        // Prettier
         "prettier/prettier": "error",
+
+        // React overrides
         "react/react-in-jsx-scope": "off", // Not needed in React 17+
-        "import/extensions": "off", // Let TS handle extensions
+        "react/jsx-filename-extension": [1, { extensions: [".tsx", ".jsx"] }], // Allow JSX in TSX files
+        "react/function-component-definition": [
+            2,
+            { namedComponents: ["arrow-function", "function-declaration"] },
+        ],
+        "react/require-default-props": "off",
+        "react/jsx-props-no-spreading": "off", // Off for react-hook-form
+
+        // TS overrides
         "@typescript-eslint/no-unused-vars": ["error"],
 
-        // ✅ Allow JSX in TSX files
-        "react/jsx-filename-extension": [1, { extensions: [".tsx", ".jsx"] }],
-
+        // Import overrides
+        "import/extensions": "off", // Let TS handle extensions
         "import/prefer-default-export": "off",
+        "import/no-extraneous-dependencies": [
+            "error",
+            {
+                devDependencies: [
+                    "**/*.test.{js,ts,jsx,tsx}",
+                    "**/*.spec.{js,ts,jsx,tsx}",
+                    "test/**",
+                    "tests/**",
+                    "**/jest.setup.{js,ts}",
+                ],
+            },
+        ],
     },
     settings: {
         "import/resolver": {

@@ -1,3 +1,22 @@
+:root {
+    --gray-50: #f8f9faff;
+    --gray-100: #e9ecefff;
+    --gray-200: #dee2e6ff;
+    --gray-300: #ced4daff;
+    --gray-400: #adb5bdff;
+    --gray-500: #6c757dff;
+    --gray-600: #495057ff;
+    --gray-700: #343a40ff;
+    --gray-800: #212529ff;
+    --accent: #4361ee;
+    --accent2: #3f37c9;
+}
+
 html,
 body {
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    padding: 1rem;
 }

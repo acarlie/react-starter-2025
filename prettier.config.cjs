@@ -1,8 +1,8 @@
 module.exports = {
-  semi: true,
-  singleQuote: false,
-  trailingComma: "es5",
-  printWidth: 100,
-  tabWidth: 4,
-  endOfLine: "lf",
+    semi: true,
+    singleQuote: false,
+    trailingComma: "es5",
+    printWidth: 100,
+    tabWidth: 4,
+    endOfLine: "lf",
 };
